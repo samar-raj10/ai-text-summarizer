@@ -2,7 +2,7 @@
 
 An interactive, deep learning-powered text summarization application built with Python and the Hugging Face `transformers` library. The project leverages **BART (Bidirectional and Auto-Regressive Transformers)** to generate highly coherent, abstractive summaries of long articles based on customizable length preferences.
 
-## 🚀 Features
+## Features
 - **Abstractive Summarization**: Utilizes the state-of-the-art `facebook/bart-large-cnn` model trained specifically for sequence-to-sequence summarization.
 - **Interactive Interface**: Prompts users to paste their own custom articles directly in the environment.
 - **Customizable Summary Lengths**: Allows users to choose between three target summary configurations:
@@ -12,7 +12,7 @@ An interactive, deep learning-powered text summarization application built with 
 
 ---
 
-## 🛠️ Tech Stack & Dependencies
+## Tech Stack & Dependencies
 - **Python 3.x**
 - **PyTorch**: Deep learning backend framework.
 - **Hugging Face Transformers**: Library providing pre-trained models and tokenizers.
@@ -20,7 +20,7 @@ An interactive, deep learning-powered text summarization application built with 
 
 ---
 
-## 📦 Installation & Setup
+## Installation & Setup
 
 Ensure you have the required packages installed. You can install all dependencies by running:
 
@@ -30,7 +30,7 @@ pip install transformers torch sentencepiece pandas numpy
 
 ---
 
-## 💻 How It Works
+## How It Works
 
 ### 1. Model Loading
 We utilize `AutoTokenizer` and `AutoModelForSeq2SeqLM` to initialize the pre-trained `facebook/bart-large-cnn` model:
@@ -86,3 +86,27 @@ if user_article.strip():
     user_result = summarize(user_article, max_len=max_l, min_len=min_l)
     print(user_result)
 ```
+
+---
+
+## Test Cases
+
+### 1. Requesting for short length summary
+
+<img width="1712" height="372" alt="image" src="https://github.com/user-attachments/assets/3f83301f-8924-4751-80fe-f61a44fd0ed2" />
+
+### 2. Requesting for medium length summary
+
+<img width="1702" height="377" alt="image" src="https://github.com/user-attachments/assets/af120b71-5825-4e2b-a8da-a890125ddb8a" />
+
+### 3. Requesting for long length summary
+
+<img width="1706" height="402" alt="image" src="https://github.com/user-attachments/assets/1dfd2e67-f2fc-4a1b-96a5-7de1d81b46a9" />
+
+### 4. Requesting with empty input 
+
+<img width="607" height="196" alt="image" src="https://github.com/user-attachments/assets/ab840e82-7762-4b6c-9cff-1e9af6d8f4c8" />
+
+
+
+
